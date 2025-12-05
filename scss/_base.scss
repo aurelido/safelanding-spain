@@ -1,0 +1,45 @@
+@use "globals" as *;
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 100%;
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: $font-body;
+  font-size: $fs-body;
+  line-height: 1.6;
+  color: $color-text-main;
+  background-color: $color-bg-page;
+}
+
+img,
+video {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+a {
+  color: $color-brand-primary;
+  text-decoration: none;
+
+  &:hover {
+    text-decoration: underline;
+  }
+}
+
+h1, h2, h3 {
+  font-weight: 600;
+}
+
+ul {
+  padding-left: $space-4;
+}

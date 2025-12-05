@@ -1,0 +1,44 @@
+@use "../globals" as *;
+
+.section--about {
+  background-color: $color-bg-page;
+}
+
+.about {
+  display: flex;
+  flex-direction: column;
+  gap: $space-6;
+
+  &__image {
+    border-radius: $radius-md;
+    overflow: hidden;
+    max-width: 360px;
+  }
+
+  &__content {
+    font-size: $fs-body;
+  }
+
+  &__list {
+    margin: 0 0 $space-4;
+    padding-left: $space-4;
+
+    li {
+      margin-bottom: $space-2;
+    }
+  }
+
+  @include respond-tablet {
+    flex-direction: row;
+    align-items: flex-start;
+    gap: $space-8;
+
+    &__image {
+      flex: 0 0 320px;
+    }
+
+    &__content {
+      flex: 1;
+    }
+  }
+}

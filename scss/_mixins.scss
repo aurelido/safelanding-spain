@@ -1,0 +1,13 @@
+@use "tokens" as *;
+
+@mixin respond-tablet {
+  @media (min-width: $bp-tablet) {
+    @content;
+  }
+}
+
+@mixin respond-desktop {
+  @media (min-width: $bp-desktop) {
+    @content;
+  }
+}

@@ -1,0 +1,48 @@
+@use "globals" as *;
+
+.container {
+  width: 100%;
+  max-width: 1120px;
+  margin-inline: auto;
+  padding-inline: $space-4;
+}
+
+.section {
+  padding-block: $space-10;
+  scroll-margin-top: 80px; // offset for sticky header
+
+  @include respond-tablet {
+    padding-block: $space-12;
+  }
+
+  &__header {
+    margin-bottom: $space-6;
+    text-align: left;
+
+    &--center {
+      text-align: center;
+      margin-inline: auto;
+      max-width: 640px;
+    }
+  }
+
+  &__eyebrow {
+    font-size: $fs-small;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: $color-brand-accent;
+    margin-bottom: $space-2;
+  }
+
+  &__title {
+    font-family: $font-heading-serif;
+    font-size: $fs-h2;
+    line-height: 1.3;
+    margin: 0 0 $space-3;
+  }
+
+  &__subtitle {
+    color: $color-text-muted;
+    margin: 0;
+  }
+}

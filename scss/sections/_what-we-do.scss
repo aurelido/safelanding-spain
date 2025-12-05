@@ -1,0 +1,76 @@
+@use "../globals" as *;
+
+.section--what-we-do {
+  background-color: $color-bg-page;
+}
+
+.whatwedo {
+  display: flex;
+  flex-direction: column;
+  gap: $space-6;
+
+  @include respond-tablet {
+    gap: $space-8;
+  }
+
+  &__steps {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: $space-6;
+
+    @include respond-tablet {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: $space-8;
+    }
+
+    @include respond-desktop {
+      gap: $space-10;
+    }
+  }
+
+  &__step {
+    height: 100%;
+  }
+
+  &__step-header {
+    display: flex;
+    align-items: center;
+    gap: $space-3;
+    margin-bottom: $space-2;
+  }
+
+  &__step-badge {
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    background-color: $color-brand-primary-soft;
+    color: $color-brand-primary;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 600;
+    font-size: $fs-small;
+  }
+
+  &__disclaimer {
+    border-radius: $radius-md;
+    background-color: $color-brand-accent-soft;
+    padding: $space-4 $space-6;
+    border-left: 4px solid $color-brand-accent;
+  }
+
+  &__disclaimer-label {
+    font-size: $fs-small;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    margin: 0 0 $space-1;
+    color: $color-brand-accent;
+  }
+
+  &__disclaimer-text {
+    margin: 0;
+    font-size: $fs-small;
+    color: $color-text-main;
+  }
+}

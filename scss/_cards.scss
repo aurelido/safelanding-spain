@@ -1,0 +1,48 @@
+@use "globals" as *;
+
+.card {
+  background-color: $color-bg-surface;
+  border-radius: $radius-md;
+  box-shadow: $shadow-soft;
+  padding: $space-6;
+  display: flex;
+  flex-direction: column;
+  gap: $space-3;
+
+  &__title {
+    font-family: $font-heading-sans;
+    font-size: $fs-h3;
+    font-weight: 600;
+    margin: 0;
+  }
+
+  &__body {
+    margin: 0;
+  }
+
+  &__meta {
+    font-size: $fs-small;
+    color: $color-text-muted;
+  }
+
+  &__actions {
+    margin-top: $space-4;
+  }
+
+  &__list {
+    margin: 0 0 $space-3;
+    padding-left: $space-4;
+
+    li {
+      margin-bottom: $space-2;
+    }
+  }
+
+  &--service {
+    border-top: 3px solid $color-brand-accent-soft;
+  }
+
+  &--step {
+    border-top: 3px solid $color-brand-primary-soft;
+  }
+}

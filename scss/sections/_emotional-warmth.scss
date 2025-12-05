@@ -1,0 +1,46 @@
+@use "../globals" as *;
+
+.section--emotional {
+  background-color: $color-bg-page;
+}
+
+.emotional {
+  display: flex;
+  flex-direction: column;
+  gap: $space-6;
+
+  &__image {
+    border-radius: $radius-md;
+    overflow: hidden;
+  }
+
+  &__content {
+    font-size: $fs-body;
+  }
+
+  &__list {
+    padding-left: $space-4;
+    margin: 0 0 $space-3;
+  }
+
+  &__item {
+    margin-bottom: $space-2;
+  }
+
+  &__note {
+    font-size: $fs-small;
+    color: $color-text-muted;
+    margin: 0;
+  }
+
+  @include respond-tablet {
+    flex-direction: row;
+    align-items: center;
+    gap: $space-8;
+
+    &__image,
+    &__content {
+      flex: 1;
+    }
+  }
+}
